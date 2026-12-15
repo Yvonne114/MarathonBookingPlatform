@@ -1,0 +1,38 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies (根目錄與 server/ 底下的 node_modules 都會被忽略)
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+build/
+
+# Environment variables (避免把金鑰或資料庫密碼推上 Git)
+.env
+.env.*
+!.env.example
+
+# Cache & temp files
+.vite/
+.cache/
+*.tsbuildinfo
+.DS_Store
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.local
